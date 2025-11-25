@@ -16,7 +16,7 @@ final_pixels = []
 for i in range(len(r_data)):
     mx = max(r_data[i], g_data[i], b_data[i])
     mn = min(r_data[i], g_data[i], b_data[i])
-    gray = (mx + mn) // 2   # your formula
+    gray = (mx + mn) // 2   # Desaturation formula
     final_pixels.append(gray)
 
 # Create grayscale image
